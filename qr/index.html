@@ -34,6 +34,11 @@ ol{padding-left:20px}
 <header><a href="../"><img src="https://github.com/agmabygg.png" alt=""></a><h1 data-t="title"></h1>
 <select id="lang"><option value="no">Norsk</option><option value="en">English</option><option value="pl">Polski</option></select></header>
 <main>
+<div class="box" id="support" style="grid-column:1/-1;text-align:center;border:2px solid #9c4a32">
+<p id="supTxt" style="font-size:1.05em;margin:0 0 12px"></p>
+<a href="https://www.printables.com/model/1941421" target="_blank" rel="noopener" style="display:inline-block;background:#fa6831;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;margin:4px">Printables</a>
+<a href="https://makerworld.com/@Ferri" target="_blank" rel="noopener" style="display:inline-block;background:#00ae42;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;margin:4px">MakerWorld</a>
+</div>
 <div class="box">
 <label data-t="type"></label>
 <select id="type"><option value="url" data-t="tUrl"></option><option value="wifi" data-t="tWifi"></option><option value="vcard" data-t="tCard"></option><option value="social" data-t="tSoc"></option><option value="tel" data-t="tTel"></option><option value="text" data-t="tText"></option></select>
@@ -158,5 +163,6 @@ $('mid').addEventListener('input',()=>$('f-mid').classList.toggle('hide',$('mid'
 $('lang').onchange=()=>{L=$('lang').value;applyLang()};
 window.addEventListener('load',applyLang);
 </script>
+<script>(function(){var S={no:"\u2764\ufe0f Liker du generatoren? Last ned modellen p\u00e5 Printables eller MakerWorld, legg ut et bilde av utskriften din (Make) og gi en like \u2013 det hjelper meg mye!",en:"\u2764\ufe0f Like this generator? Please download the model on Printables or MakerWorld, post a photo of your print (Make) and give it a like \u2013 it really helps me!",pl:"\u2764\ufe0f Podoba Ci si\u0119 generator? Pobierz model na Printables lub MakerWorld, dodaj zdj\u0119cie swojego wydruku (Make) i daj lajka \u2013 bardzo mi to pomaga!"};function u(){var l=document.getElementById("lang");var v=(l&&l.value)||"no";document.getElementById("supTxt").textContent=S[v]||S.en;}var l=document.getElementById("lang");if(l)l.addEventListener("change",function(){setTimeout(u,0)});setTimeout(u,0);})();</script>
 </body>
 </html>
